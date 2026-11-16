@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name           Gible's Style
 @namespace      github.com/gible
-@version        1.0.27
+@version        1.0.28
 @description    My custom styles
 @author         gible
 @homepageURL    https://github.com/gible/usercss
@@ -43,14 +43,18 @@ textarea {
         max-width:unset;
     }
     article+hr {display:none;}
-    div.grid-container{
-        display:block;
+    div.grid-container {display:block;}
+    /*Fix for non-multi on tablet*/
+    @media (max-width: 900px) {
+        #main-content {
+            margin-left:20px;
+        }
     }
     #subgrid-container {
         margin-right: 0;
     }
     #user-drawer-content,
-    #mini-inbox-tooltip > div{
+    #mini-inbox-tooltip > div {
         position:fixed;
         z-index:3;
         top:60px;
@@ -93,6 +97,13 @@ textarea {
     shreddit-post {
         padding-left:0 !important;
         padding-right:0 !important;
+    }
+    .rpl-bottom-sheet.configured-xpromo.configured-xpromo-bottom-sheet {
+        display:none !important;
+    }
+    body.rpl-scroll-lock {
+        overflow: unset !important;
+        padding-right: var(--faceplate-body-padding) !important;
     }
 }
 @-moz-document regexp("https?://(www\\.)?reddit\\.com/r/.*") {
@@ -273,7 +284,6 @@ textarea {
     }
     #video, iframe {
         max-height:unset;
-        aheight:655px;
         position:static;
     }
     /* dark mode */
