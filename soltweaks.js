@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         SOL Tweaks
 // @namespace    http://tampermonkey.net/
-// @version      2026-11-29
+// @version      2026-11-30
 // @description  try to take over the world!
 // @author       Gible Fog
 // @match        https://storiesonline.net/library/*
@@ -11,9 +11,7 @@
 // ==/UserScript==
 
 (()=>{
-    document.addEventListener('DOMContentLoaded', ()=>{
-        [...document.querySelectorAll('tr>td:nth-of-type(2)>a')]
-            .filter((a)=>(a.href.search(/\/[sn]\//)>0))
-            .forEach(e=>{e.target='_blank'});
-    });
+    [...document.querySelectorAll('tr>td:nth-of-type(2)>a')]
+        .filter((a)=>(a.href.search(/\/[sn]\//)>0))
+        .forEach(e=>{e.target='_blank'});
 })();

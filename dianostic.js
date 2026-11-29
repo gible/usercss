@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Gible's Diagnostics
 // @namespace    http://tampermonkey.net/
-// @version      2026-11-25
+// @version      2026-11-30
 // @description  Gible's Diagnostics
 // @author       Gible Fog
 // @match        *://*
@@ -17,10 +17,6 @@
     {
 
     }
-    //after DOM load
-    document.addEventListener('DOMContentLoaded', ()=>{
-
-    });
     //after full page(incl. CSS) load
     window.addEventListener('load', ()=>{
 
