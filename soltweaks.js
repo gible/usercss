@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         SOL Tweaks
 // @namespace    http://tampermonkey.net/
-// @version      2026-12-04
+// @version      2026-12-05
 // @description  try to take over the world!
 // @author       Gible Fog
 // @match        https://storiesonline.net/library/*
@@ -21,7 +21,10 @@
         h=t.querySelector('tr:first-of-type');
     [...t.querySelectorAll('tr')]
         .filter(e=>(''==e.querySelector('td:nth-child(7)')?.innerText))
-        .forEach(e=>{h.after(e)});
+        .forEach(e=>{
+          e.querySelector('td:nth-child(7)').innerText='New!';
+          h.after(e);
+          });
         //fix striping
     [...t.querySelectorAll('tr')]
         .forEach(e=>{
