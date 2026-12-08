@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Comic Sans Everywhere
 // @namespace    http://tampermonkey.net/
-// @version      2026-11-21
+// @version      2026-11-22
 // @description  Comic Sans Everywhere
 // @author       Gible Fog
 // @match        *://*
@@ -9,6 +9,9 @@
 // @exclude      *://www.google.com*
 // @exclude      *://www.nexusmods.com*
 // @exclude      *://www.gible.net*
+// @exclude      *://app.plex.tv*
+// @exclude      *://server:32400*
+// @exclude      *://gible.duckdns.org:32400*
 // @icon         https://www.gible.net/favicon.ico
 // @downloadURL  https://raw.githubusercontent.com/gible/usercss/main/comicsans.js
 // @updateURL    https://raw.githubusercontent.com/gible/usercss/main/comicsans.js
